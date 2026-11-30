@@ -2,73 +2,74 @@
 <html lang="uk">
 <head>
     <meta charset="UTF-8">
-    <title>Про мене</title>
-    <style>
-        body {
-            font-family: 'Comic Sans MS', cursive, sans-serif;
-            background-color: #f9f9f9;
-            color: #333;
-            margin: 40px;
-        }
-        h1, h2 {
-            text-align: center;
-        }
-        .custom-text {
-            font-weight: bold;
-            text-decoration: underline;
-            color: #2e8b57; 
-        }
-        ul {
-            list-style-type: circle;
-        }
-    
-        img {
-            width: 300px;
-            height: auto;
-            display: block;
-            margin: 0 auto;
-        }
-        .iframe-container {
-            text-align: center;
-            margin-top: 20px;
-        }
-    </style>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechStore — Інтернет-магазин</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <h1>Про мене</h1>
-    <p>Вітаю! Це моя персональна веб-сторінка, створена в рамках практичної роботи. Тут зібрана коротка інформація про мої захоплення та вподобання.</p>
+    <header class="header">
+        <div class="container header-inner">
+            <a href="#" class="logo">TechStore</a>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#">Головна</a></li>
+                    <li><a href="#">Каталог</a></li>
+                    <li><a href="#">Акції</a></li>
+                    <li><a href="#">Контакти</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
 
-    <hr>
+    <main class="main container">
+        <h1 class="page-title">Популярні товари</h1>
 
-    <h2>Мої улюблені предмети</h2>
-    <p class="custom-text">Цей абзац оформлений за спеціальними вимогами: текст жирний, підкреслений, зеленого кольору та виконаний нестандартним шрифтом.</p>
-    <ul>
-        <li>Веб-розробка</li>
-        <li>Комп'ютерні системи</li>
-        <li>Фізика</li>
-    </ul>
+        <section class="products-grid">
+            
+            <article class="product-card">
+                <h2 class="product-title">Ноутбук ProBook 15</h2>
+                <p class="product-price">28 500 грн</p>
+                <button class="buy-btn">Купити</button>
+            </article>
 
-    <hr>
+            <article class="product-card">
+                <img src="https://placehold.co/400x300/e2e8f0/1e293b?text=Смартфон" alt="Смартфон">
+                <h2 class="product-title">Смартфон Galaxy X</h2>
+                <p class="product-price">19 200 грн</p>
+                <button class="buy-btn">Купити</button>
+            </article>
 
-    <h2>Фотографія</h2>
-    
-    <a href="https://images.unsplash.com" target="_blank">
-        <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97" alt="Приклад зображення комп'ютера">
-    </a>
+            <article class="product-card">
+                <img src="https://placehold.co/400x300/e2e8f0/1e293b?text=Навушники" alt="Навушники">
+                <h2 class="product-title">Навушники AirSound</h2>
+                <p class="product-price">4 300 грн</p>
+                <button class="buy-btn">Купити</button>
+            </article>
 
-    <hr>
+            <article class="product-card">
+                <img src="https://placehold.co/400x300/e2e8f0/1e293b?text=Смарт-годинник" alt="Смарт-годинник">
+                <h2 class="product-title">Годинник SmartWatch 4</h2>
+                <p class="product-price">6 800 грн</p>
+                <button class="buy-btn">Купити</button>
+            </article>
 
-    <h2>Цікаві медіаматеріали</h2>
-    <div class="iframe-container">
-    
-    <iframe width="560" height="315" src="https://www.youtube.com/embed/M7lc1UVf-VE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            <article class="product-card">
+                <img src="https://placehold.co/400x300/e2e8f0/1e293b?text=Планшет" alt="Планшет">
+                <h2 class="product-title">Планшет TabPad 11</h2>
+                <p class="product-price">14 900 грн</p>
+                <button class="buy-btn">Купити</button>
+            </article>
 
-    <hr>
+            <article class="product-card">
+                <img src="https://placehold.co/400x300/e2e8f0/1e293b?text=Клавіатура" alt="Клавіатура">
+                <h2 class="product-title">Механічна клавіатура</h2>
+                <p class="product-price">3 100 грн</p>
+                <button class="buy-btn">Купити</button>
+            </article>
 
-    <h2>Контактні дані</h2>
-    <p>Зі мною можна зв'язатися через навчальну пошту або репозиторій на GitHub.</p>
-        <a href="https://github.com/den4ikxakin/I22_OliynykDenis" target="_blank">репозиторій на GitHub</a>.</p>
+        </section>
+    </main>
 
 </body>
 </html>
